@@ -1,12 +1,12 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Lantern Tide 灯潮渔港 — entrypoint for the make.fun fishing bounty.
+// The game itself is one static file, game/index.html: aim-and-charge casting
+// over three depth zones, a bite strike window, a tension-line fight with
+// snap/slack failure, a 7-species catch log, basket + lantern-shop settlement,
+// four upgrade tracks, combos, and an 18:00-22:00 harbour day ending in a
+// closing ledger. No assets, no network; sound is synthesised with WebAudio.
+// This program copies game/ and screenshots/ to the output directory and
+// writes dossier.json there with the vendored make.fun library, so the judge
+// reads the screenshots and the source outline of exactly what ships.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
